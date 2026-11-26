@@ -4,14 +4,14 @@ export const PATH = {
   register: '/auth/register',
   login: '/auth/login',
   list: '/classrooms',
-  detail: (id: string) => `/classrooms/${id}`,
-  create: (id: string) => `/classrooms/${id}/requests`,
-  mine: '/me/requests',
-  transition: (id: number) => `/requests/${id}/cancel`,
+  detail: (id: string) => '/locations/${id}',
+  create: (id: string) => '/locations/${id}/tickets',
+  mine: '/me/tickets',
+  transition: (id: number) => `/tickets/${id}/close`,
 };
 
 export const UI = {
-  title: 'SoporteUTEC',
+  title: 'Aula Soporte',
   catalog: 'Aulas',
   detail: 'Detalle del aula',
   myOperations: 'Mis solicitudes',
