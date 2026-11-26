@@ -3,7 +3,7 @@ export const BASE_URL = 'https://aulasoporte-api.aaron-navarro.workers.dev/api';
 export const PATH = {
   register: '/auth/register',
   login: '/auth/login',
-  list: '/classrooms',
+  list: '/locations',
   detail: (id: string) => '/locations/${id}',
   create: (id: string) => '/locations/${id}/tickets',
   mine: '/me/tickets',
@@ -15,7 +15,7 @@ export const UI = {
   catalog: 'Aulas',
   detail: 'Detalle del aula',
   myOperations: 'Mis solicitudes',
-  detailRoute: '/classrooms',
+  detailRoute: '/locations',
   myRoute: '/my-requests',
   submit: 'Enviar solicitud',
   success: 'Solicitud registrada.',
@@ -63,3 +63,10 @@ export const RULE = {
   allowedStatus: 'ACTIVE',
   invalidStateCode: 'INVALID_STATE',
 };
+
+export const ERROR = {
+  default: 'Error inesperado',
+  duplicate: 'Aula existente',
+  notFound: 'Aula no encontrada',
+  closed: 'Aula cerrada',
+}
